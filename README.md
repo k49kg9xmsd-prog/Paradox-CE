@@ -45,7 +45,7 @@ Open **PRGM**, highlight **ORBIT** and press **ENTER** to put `prgmORBIT` on the
 
 **Before you start** — Back up your calculator. The installer needs an existing CE environment that can run ASM programs. Only run programs you trust. Some older programs can crash or cause data loss.
 
-1. Open [**Releases**](https://github.com/k49kg9xmsd-prog/Paradox-CE/releases), download `Paradox-1.0-Release.zip` under **Assets**, and extract it. Transfer `PARADOX.8xp` to the calculator. The examples are optional. If another copy of the app is installed, follow the [replacement instructions](#saved-settings-and-removal) first.
+1. Open [**Releases**](https://github.com/k49kg9xmsd-prog/Paradox-CE/releases), download `PARADOX.8xp` under **Assets**, and extract it. Transfer `PARADOX.8xp` to the calculator. The examples are optional. If another copy of the app is installed, follow the [replacement instructions](#saved-settings-and-removal) first.
 2. Run **PARADOX** in your ASM environment. After installation, press **ENTER**, then **CLEAR** to keep the installer.
 3. Open **APPS → Paradox**. Press **ENTER** to continue or **←** to go back. On the warning page, wait three seconds and press **ENTER** to acknowledge it.
 4. Choose **Enjoy!** The screen goes black for about a second, then shows **ASM Restored**. You can start typing right away.
