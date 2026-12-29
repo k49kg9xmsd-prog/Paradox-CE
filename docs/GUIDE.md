@@ -1,78 +1,103 @@
-<p align="center">
-  <img src="docs/media/paradox.svg" width="100%" alt="Paradox 1.0 for TI-84 Plus CE Python — What if ASM had never been removed?">
-</p>
+# Using Paradox 1.0
+
+[Back to Paradox](../README.md) · [Installation](../README.md#installation) · [Removal](../README.md#saved-settings-and-removal)
+
+## ASM examples
+
+The optional examples are available as [source code](../examples). Follow the [build instructions](DEVELOPMENT.md#build-the-examples) to generate the `.8xp` files in the `build/` folder. After [installing Paradox](../README.md#installation), transfer only the examples you want to try. Check the names first so you don’t overwrite your own programs. Leave **Run ASM directly** on for the direct launch and TI-BASIC examples.
+
+### Two ways to launch ORBIT
 
 <p align="center">
-  <strong><a href="https://github.com/k49kg9xmsd-prog/Paradox-CE/releases">Releases</a></strong> &nbsp; · &nbsp;
-  <a href="#installation">Installation</a> &nbsp; · &nbsp;
-  <a href="#saved-settings-and-removal">Saved settings &amp; removal</a> &nbsp; · &nbsp;
-  <a href="docs/DEVELOPMENT.md">Build from source</a>
+  <img width="48%" src="media/orbit.gif" alt="Running prgmORBIT directly">
+  <img width="48%" src="media/explicit.gif" alt="Choosing Asm( in CATALOG and running Asm(prgmORBIT)">
 </p>
 
-Remember picking a game from **PRGM** and pressing **ENTER**? Paradox brings that shortcut back to the TI-84 Plus CE Python.
+Transfer `ORBIT.8xp`. On the left, **PRGM → ORBIT → ENTER → ENTER** runs the program directly. On the right, **2nd → 0** opens **CATALOG**. Select `Asm(`, insert `prgmORBIT` from **PRGM**, close the parenthesis and press **ENTER**. Both paths draw the same curve. Once it finishes, press a key to return.
 
-## Run ASM from PRGM
+For command help, highlight an ASM command in **CATALOG** and press **+**. Use the arrow keys to browse the entries.
+
+### Call ASM from TI-BASIC
 
 <p align="center">
-  <img src="docs/media/orbit.gif" width="48%" alt="Selecting ORBIT in PRGM and running it to draw a blue and pink curve">
-  <img src="docs/media/commands.gif" width="48%" alt="Browsing the three ASM commands and opening CATALOG HELP">
-  <br>
-  <sub>Direct launch &nbsp; · &nbsp; ASM commands in CATALOG &nbsp; · &nbsp; Recorded in CEmu</sub>
+  <img width="60%" src="media/basic.gif" alt="RUNORBIT displays BEFORE ASM, draws ORBIT, then displays BACK IN BASIC">
 </p>
 
-Open **PRGM**, highlight **ORBIT** and press **ENTER** to put `prgmORBIT` on the home screen. Press **ENTER** again to watch an eZ80 program draw a curve from 8,000 points. Press a key to return. **Run ASM directly** is on by default.
+Transfer `RUNORBIT.8xp` and `ORBIT.8xp`. Run **RUNORBIT**, then press **ENTER** at the pause. Press a key after the drawing finishes. The last line confirms that control returned to TI-BASIC.
 
-- **Use the classic commands.** Open **CATALOG** with **2nd → 0** to find `Asm(`, `AsmComp(` and `Asm84CEPrgm`.
-- **Call ASM from TI-BASIC.** Watch `RUNORBIT` hand control to the graphics routine and resume on the very next line.
-- **Compile on the calculator.** Turn editable hex into a runnable program with `AsmComp(`.
+```text
+Disp "BEFORE ASM"
+Pause
+prgmORBIT
+Disp "BACK IN BASIC"
+```
 
-[See all three demos](docs/GUIDE.md#asm-examples) · [Read the ORBIT source](examples/orbit.asm) · [Build the examples](docs/DEVELOPMENT.md#build-the-examples)
-
-## First launch and settings
+### Compile a program on the calculator
 
 <p align="center">
-  <img src="docs/media/intro.gif" width="48%" alt="Four-page first launch ending with ASM Restored">
-  <img src="docs/media/settings.gif" width="48%" alt="Turning on lowercase input, adjusting brightness and opening About">
-  <br>
-  <sub>First launch &nbsp; · &nbsp; Settings and About &nbsp; · &nbsp; Recorded in CEmu at 320 × 240</sub>
+  <img width="60%" src="media/compiler.gif" alt="Editing PXHEX, compiling it with PXCMP and running the generated PXSHOW program">
 </p>
 
-- **Type lowercase letters.** Enable lowercase input, then try **ALPHA → ALPHA → MATH** on the home screen to type `a`.
-- **Adjust the display.** Turn on inverted colors or use **← / →** to adjust brightness from 0 to 255. Hold a key for larger changes.
-- **Choose when to power down.** Automatic power off starts enabled. If you switch it off, remember to turn off the calculator yourself.
+1. Transfer `PXHEX.8xp` and `PXCMP.8xp`. Make sure the name **PXSHOW** is free.
+2. Open **PRGM → EDIT → PXHEX** to see the `Asm84CEPrgm` header and hex digits. Exit with **2nd → MODE**.
+3. Run **PXCMP**. Its single line, `AsmComp(prgmPXHEX,prgmPXSHOW)`, creates **PXSHOW** on the calculator.
+4. Run **PXSHOW** from **PRGM**. It prints **ASM** and waits for a key.
 
-## Installation
+To clean up, remove only the example programs you transferred and the **PXSHOW** you created under **2nd → + (MEM) → 2:Mem Management/Delete → 7:Prgm**. The examples are independent of your Paradox settings.
 
-**Before you start** — Back up your calculator. The installer needs an existing CE environment that can run ASM programs. Only run programs you trust. Some older programs can crash or cause data loss.
+[Example sources](../examples/programs.asm) · [Build the examples](DEVELOPMENT.md#build-the-examples)
 
-1. Open [**Releases**](https://github.com/k49kg9xmsd-prog/Paradox-CE/releases) and download `PARADOX.8xp` under **Assets**. Transfer the file directly to your calculator using TI Connect CE. If another copy of the app is installed, follow the [replacement instructions](#saved-settings-and-removal) first.
-2. Run **PARADOX** in your ASM environment. After installation, press **ENTER**, then **CLEAR** to keep the installer.
-3. Open **APPS → Paradox**. Press **ENTER** to continue or **←** to go back. On the warning page, wait three seconds and press **ENTER** to acknowledge it.
-4. Choose **Enjoy!** The screen goes black for about a second, then shows **ASM Restored**. You can start typing right away.
-
-Open **APPS → Paradox** again to change settings. Use **↑ / ↓** to move, **ENTER** to select and **CLEAR** to save and exit. See the [illustrated guide](docs/GUIDE.md) for more examples.
-
-## Saved settings and removal
-
-Paradox saves your switches, brightness and first-launch progress in two archived AppVars named **`YUZUCFGA`** and **`YUZUCFGB`**. It alternates between them, so you may see only one. After a RAM clear, open **APPS → Paradox** once to reapply your preferences.
+## From the home screen
 
 <p align="center">
-  <img src="docs/media/memory.png" width="45%" alt="Memory Management menu with B:AppVars selected">
-  <img src="docs/media/appvars.png" width="45%" alt="Archived YUZUCFGA and YUZUCFGB at the bottom of the AppVars list">
+  <img width="47%" src="media/launch.gif" alt="Running prgmYZPROBE directly and returning to the home screen">
+  <img width="47%" src="media/lower.gif" alt="Typing and displaying the lowercase string paradox">
 </p>
 
-- **Pause** — In settings, choose **Disable Paradox** and confirm with **ENTER**. Opening Paradox again reactivates it.
-- **Replace the app** — Disable it first. In **2nd → + (MEM) → 2:Mem Management/Delete**, choose **A:Apps** and delete only **Paradox**. Keep both AppVars, then run the installer again.
-- **Remove everything** — Disable and remove the app as above. In **B:AppVars**, highlight **YUZUCFGA** and **YUZUCFGB** one at a time, press **DEL** and confirm **Yes** for each one present. Under **7:Prgm**, delete **PARADOX** if you kept the installer. Leave unrelated files alone.
+The left recording shows the [sample ASM program](../tests/probe.asm) after selecting it in **PRGM**. Press **ENTER** to run it and any key to return. The sample is optional and separate from the installer.
 
-Deleting both AppVars removes all saved preferences and brings back the introduction on the next activation. Deleting just one can bring back older settings. [More about backups and resets](docs/GUIDE.md#where-your-settings-live).
+The right recording shows lowercase input. Turn on **Lowercase input**, save with **CLEAR**, then press **ALPHA** twice before a letter key. Try typing inside quotation marks to display a string.
 
-## Compatibility
+## Settings and About
 
-Tested in the CEmu core with English TI-OS **5.8.1.0012** on an emulated **Rev M TI-84 Plus CE Python**. Physical hardware and other OS versions remain unverified. Display effects and timing can vary.
+<p align="center">
+  <img width="31%" src="media/settings.png" alt="Default switches">
+  <img width="31%" src="media/brightness.png" alt="Brightness set to 128">
+  <img width="31%" src="media/about.png" alt="About Paradox 1.0 and replay option">
+</p>
 
-[Build and test notes](docs/DEVELOPMENT.md) · [SHA-256](SHA256SUMS) · [Source](src/main.asm)
+The first two switches start off. **Auto power off** and **Run ASM directly** start on. Press **ENTER**, **←** or **→** to toggle a switch. The highlight moves with **↑** and **↓**.
 
----
+**Brightness** starts at the current system level. A tap changes it by one. If the display becomes too dark while adjusting it, hold **→** on the brightness row. TI-OS may later change the backlight. Opening Paradox reapplies your saved setting. Some emulators do not display inversion or backlight changes.
 
-Created by [Tim_Lin](https://www.cemetech.net/users/Tim_Lin). Based on [AsmHook2](https://github.com/RoccoLoxPrograms/AsmHook2) by RoccoLox Programs and Jacobly. [Credits and notices](THIRD_PARTY.md).
+**Restore defaults** resets the four switches and keeps brightness and introduction progress. Confirm with **ENTER** and press **CLEAR** to save.
+
+**About Paradox** includes credits and a link to the author. Press **ENTER** there to replay the guide without the countdown. Press **CLEAR** to leave the replay.
+
+## Turning Paradox on and off
+
+<p align="center">
+  <img width="47%" src="media/active.gif" alt="Reopening Paradox after disabling it">
+  <img width="47%" src="media/disable.gif" alt="Confirming Disable Paradox and returning quietly to the home screen">
+</p>
+
+After the first setup, activation shows a short animation. **ASM Restored** is an activation notice. It does not clear RAM. Select **Disable Paradox** and confirm to save your preferences and return to the home screen. Leave the app closed to keep it disabled.
+
+## Where your settings live
+
+Press **2nd**, then **+** to open **MEM**. Choose **2:Mem Management/Delete**. Scroll to **B:AppVars** and press **ENTER**.
+
+<p align="center">
+  <img width="47%" src="media/appvars.png" alt="The two Paradox preference records, marked with archive stars">
+</p>
+
+Look for **YUZUCFGA** and **YUZUCFGB**. The asterisk marks an archived entry. Keep these files archived. Paradox keeps the original YuzuHook file names for compatibility. If you still use that app, deleting these records can also remove its preferences. Keep only one app active at a time.
+
+Each time settings change, Paradox saves to the alternate slot. It loads the newest valid archived copy on the next launch. Seeing just one file after the first save is normal. To back up your preferences, copy both entries if present.
+
+- **After clearing RAM**, open Paradox manually once. A saved, completed introduction stays completed.
+- **For a fresh start**, disable Paradox, then use **DEL** on each of its two AppVars and confirm **Yes**. Open Paradox again to repeat setup. The app can stay installed.
+- **For a full uninstall**, follow the [removal checklist](../README.md#saved-settings-and-removal). Removing the installer alone leaves the installed app and preferences in place.
+- **If saving fails**, check free Archive space and the two file names. Back up existing data before removing anything. An Archive erase or full memory reset also erases preferences and can remove unrelated data.
+
+All images on this page are recordings or LCD captures from the CEmu core. The brightness example uses a saved setting of 128.
