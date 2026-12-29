@@ -26,7 +26,7 @@ Open **PRGM**, highlight **ORBIT** and press **ENTER** to put `prgmORBIT` on the
 - **Call ASM from TI-BASIC.** Watch `RUNORBIT` hand control to the graphics routine and resume on the very next line.
 - **Compile on the calculator.** Turn editable hex into a runnable program with `AsmComp(`.
 
-[See all three demos](docs/GUIDE.md#asm-examples) · [Read the ORBIT source](examples/orbit.asm) · Get the examples from [**Releases**](https://github.com/k49kg9xmsd-prog/Paradox-CE/releases).
+[See all three demos](docs/GUIDE.md#asm-examples) · [Read the ORBIT source](examples/orbit.asm) · [Build the examples](docs/DEVELOPMENT.md#build-the-examples)
 
 ## First launch and settings
 
@@ -45,7 +45,7 @@ Open **PRGM**, highlight **ORBIT** and press **ENTER** to put `prgmORBIT` on the
 
 **Before you start** — Back up your calculator. The installer needs an existing CE environment that can run ASM programs. Only run programs you trust. Some older programs can crash or cause data loss.
 
-1. Open [**Releases**](https://github.com/k49kg9xmsd-prog/Paradox-CE/releases), download `PARADOX.8xp` under **Assets**, and extract it. Transfer `PARADOX.8xp` to the calculator. The examples are optional. If another copy of the app is installed, follow the [replacement instructions](#saved-settings-and-removal) first.
+1. Open [**Releases**](https://github.com/k49kg9xmsd-prog/Paradox-CE/releases) and download `PARADOX.8xp` under **Assets**. Transfer the file directly to your calculator using TI Connect CE. If another copy of the app is installed, follow the [replacement instructions](#saved-settings-and-removal) first.
 2. Run **PARADOX** in your ASM environment. After installation, press **ENTER**, then **CLEAR** to keep the installer.
 3. Open **APPS → Paradox**. Press **ENTER** to continue or **←** to go back. On the warning page, wait three seconds and press **ENTER** to acknowledge it.
 4. Choose **Enjoy!** The screen goes black for about a second, then shows **ASM Restored**. You can start typing right away.
