@@ -11,7 +11,7 @@ make
 make verify
 ```
 
-The first command assembles [src/main.asm](../src/main.asm) into `build/PARADOX.8xp`. The second runs the Python 3 tests, compares the local build against [SHA256SUMS](../SHA256SUMS) with `sha256sum` and inspects its TI container. The 63,241-byte installer is part of `Paradox-1.0-Release.zip` on [**Releases**](https://github.com/k49kg9xmsd-prog/Paradox-CE/releases).
+The first command assembles [src/main.asm](../src/main.asm) into `build/PARADOX.8xp`. The second runs the Python 3 tests, checks the local build against [SHA256SUMS](../SHA256SUMS) with `sha256sum` and inspects its TI container. The 63,241-byte installer is available as `PARADOX.8xp` under **Assets** on the [**Releases**](https://github.com/k49kg9xmsd-prog/Paradox-CE/releases) page.
 
 Without Make, create the build directory and run `fasmg src/main.asm build/PARADOX.8xp`. The release build used fasmg g.lexx. No ROM, emulator or fonts are needed for the normal build.
 
