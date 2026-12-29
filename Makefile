@@ -6,7 +6,7 @@ PYTHON ?= python3
 APP := build/PARADOX.8xp
 SOURCES := $(wildcard src/*.asm include/*.inc)
 
-.PHONY: all prot verify test art probe emu clean
+.PHONY: all prot verify test art probe emu examples clean
 all prot: $(APP)
 
 build:
@@ -19,9 +19,9 @@ test:
 	$(PYTHON) -B tools/test_compat.py
 
 verify: $(APP) test
-	cmp download/PARADOX.8xp $(APP)
+	sha256sum -c SHA256SUMS
 	$(PYTHON) -B tools/inspect8xp.py $(APP)
-	@echo "Paradox 1.0 matches the packaged installer."
+	@echo "Paradox 1.0 matches the release checksum."
 
 art:
 	$(PYTHON) -B tools/intro.py
@@ -32,5 +32,8 @@ probe: | build
 emu:
 	bash tests/emu/basic_calls.sh "$(YUZUCE)" "$(STATE)" 1
 
+examples: | build
+	FASMG="$(FASMG)" bash examples/build.sh
+
 clean:
-	rm -f $(APP) build/YZPROBE.8xp
+	rm -f $(APP) build/YZPROBE.8xp build/ORBIT.8xp build/RUNORBIT.8xp build/PXHEX.8xp build/PXCMP.8xp build/orbit.bin

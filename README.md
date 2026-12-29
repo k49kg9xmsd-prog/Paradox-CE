@@ -3,13 +3,32 @@
 </p>
 
 <p align="center">
-  <strong><a href="download/PARADOX.8xp?raw=true">Download Paradox 1.0</a></strong> &nbsp; · &nbsp;
+  <strong><a href="https://github.com/k49kg9xmsd-prog/Paradox-CE/releases">Releases</a></strong> &nbsp; · &nbsp;
   <a href="#installation">Installation</a> &nbsp; · &nbsp;
   <a href="#saved-settings-and-removal">Saved settings &amp; removal</a> &nbsp; · &nbsp;
   <a href="docs/DEVELOPMENT.md">Build from source</a>
 </p>
 
-Remember picking a game from **PRGM** and pressing **ENTER**? Paradox brings that shortcut back to the TI-84 Plus CE Python. Launch compatible ASM programs straight from the familiar program menu.
+Remember picking a game from **PRGM** and pressing **ENTER**? Paradox brings that shortcut back to the TI-84 Plus CE Python.
+
+## Run ASM from PRGM
+
+<p align="center">
+  <img src="docs/media/orbit.gif" width="48%" alt="Selecting ORBIT in PRGM and running it to draw a blue and pink curve">
+  <img src="docs/media/commands.gif" width="48%" alt="Browsing the three ASM commands and opening CATALOG HELP">
+  <br>
+  <sub>Direct launch &nbsp; · &nbsp; ASM commands in CATALOG &nbsp; · &nbsp; Recorded in CEmu</sub>
+</p>
+
+Open **PRGM**, highlight **ORBIT** and press **ENTER** to put `prgmORBIT` on the home screen. Press **ENTER** again to watch an eZ80 program draw a curve from 8,000 points. Press a key to return. **Run ASM directly** is on by default.
+
+- **Use the classic commands.** Open **CATALOG** with **2nd → 0** to find `Asm(`, `AsmComp(` and `Asm84CEPrgm`.
+- **Call ASM from TI-BASIC.** Watch `RUNORBIT` hand control to the graphics routine and resume on the very next line.
+- **Compile on the calculator.** Turn editable hex into a runnable program with `AsmComp(`.
+
+[See all three demos](docs/GUIDE.md#asm-examples) · [Read the ORBIT source](examples/orbit.asm) · Get the examples from [**Releases**](https://github.com/k49kg9xmsd-prog/Paradox-CE/releases).
+
+## First launch and settings
 
 <p align="center">
   <img src="docs/media/intro.gif" width="48%" alt="Four-page first launch ending with ASM Restored">
@@ -18,9 +37,6 @@ Remember picking a game from **PRGM** and pressing **ENTER**? Paradox brings tha
   <sub>First launch &nbsp; · &nbsp; Settings and About &nbsp; · &nbsp; Recorded in CEmu at 320 × 240</sub>
 </p>
 
-## Make the calculator yours
-
-- **Run ASM directly.** Select a compatible program in **PRGM**, then press **ENTER** to run it. Direct launch is on by default.
 - **Type lowercase letters.** Enable lowercase input, then try **ALPHA → ALPHA → MATH** on the home screen to type `a`.
 - **Adjust the display.** Turn on inverted colors or use **← / →** to adjust brightness from 0 to 255. Hold a key for larger changes.
 - **Choose when to power down.** Automatic power off starts enabled. If you switch it off, remember to turn off the calculator yourself.
@@ -29,7 +45,7 @@ Remember picking a game from **PRGM** and pressing **ENTER**? Paradox brings tha
 
 **Before you start** — Back up your calculator. The installer needs an existing CE environment that can run ASM programs. Only run programs you trust. Some older programs can crash or cause data loss.
 
-1. Transfer [PARADOX.8xp](download/PARADOX.8xp) to the calculator. If another copy of the app is installed, follow the [replacement instructions](#saved-settings-and-removal) first.
+1. Open [**Releases**](https://github.com/k49kg9xmsd-prog/Paradox-CE/releases), download `Paradox-1.0-Release.zip` under **Assets**, and extract it. Transfer `PARADOX.8xp` to the calculator. The examples are optional. If another copy of the app is installed, follow the [replacement instructions](#saved-settings-and-removal) first.
 2. Run **PARADOX** in your ASM environment. After installation, press **ENTER**, then **CLEAR** to keep the installer.
 3. Open **APPS → Paradox**. Press **ENTER** to continue or **←** to go back. On the warning page, wait three seconds and press **ENTER** to acknowledge it.
 4. Choose **Enjoy!** The screen goes black for about a second, then shows **ASM Restored**. You can start typing right away.

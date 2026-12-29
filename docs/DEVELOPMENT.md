@@ -11,9 +11,15 @@ make
 make verify
 ```
 
-The first command assembles [src/main.asm](../src/main.asm) into `build/PARADOX.8xp`. The second uses Python 3 and `cmp` to run the file-format tests, compare the result byte for byte with [the release installer](../download/PARADOX.8xp), and check its TI container. The reference file is 63,241 bytes. Its SHA-256 is in [SHA256SUMS](../SHA256SUMS).
+The first command assembles [src/main.asm](../src/main.asm) into `build/PARADOX.8xp`. The second runs the Python 3 tests, compares the local build against [SHA256SUMS](../SHA256SUMS) with `sha256sum` and inspects its TI container. The 63,241-byte installer is part of `Paradox-1.0-Release.zip` on [**Releases**](https://github.com/k49kg9xmsd-prog/Paradox-CE/releases).
 
 Without Make, create the build directory and run `fasmg src/main.asm build/PARADOX.8xp`. The release build used fasmg g.lexx. No ROM, emulator or fonts are needed for the normal build.
+
+## Build the examples
+
+Run `make examples` with Bash, Node.js and fasmg available. The [point generator](../examples/orbit.cjs) produces the drawing data for [ORBIT](../examples/orbit.asm). The [TI-BASIC examples](../examples/programs.asm) build from the same source with different assembler flags.
+
+The four outputs are `build/ORBIT.8xp`, `build/RUNORBIT.8xp`, `build/PXHEX.8xp` and `build/PXCMP.8xp`. See the [recorded examples](GUIDE.md#asm-examples) for the transfer and test steps.
 
 ## Source map
 

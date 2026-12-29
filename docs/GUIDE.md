@@ -2,6 +2,51 @@
 
 [Back to Paradox](../README.md) · [Installation](../README.md#installation) · [Removal](../README.md#saved-settings-and-removal)
 
+## ASM examples
+
+Get `Paradox-1.0-Release.zip` from [**Releases**](https://github.com/k49kg9xmsd-prog/Paradox-CE/releases). After [installing Paradox](../README.md#installation), transfer only the files you want from the extracted `examples` folder. Check the names first so you don’t overwrite your own programs. Leave **Run ASM directly** on for the direct launch and TI-BASIC examples.
+
+### Two ways to launch ORBIT
+
+<p align="center">
+  <img width="48%" src="media/orbit.gif" alt="Running prgmORBIT directly">
+  <img width="48%" src="media/explicit.gif" alt="Choosing Asm( in CATALOG and running Asm(prgmORBIT)">
+</p>
+
+Transfer `ORBIT.8xp`. On the left, **PRGM → ORBIT → ENTER → ENTER** runs the program directly. On the right, **2nd → 0** opens **CATALOG**. Select `Asm(`, insert `prgmORBIT` from **PRGM**, close the parenthesis and press **ENTER**. Both paths draw the same curve. Once it finishes, press a key to return.
+
+For command help, highlight an ASM command in **CATALOG** and press **+**. Use the arrow keys to browse the entries.
+
+### Call ASM from TI-BASIC
+
+<p align="center">
+  <img width="60%" src="media/basic.gif" alt="RUNORBIT displays BEFORE ASM, draws ORBIT, then displays BACK IN BASIC">
+</p>
+
+Transfer `RUNORBIT.8xp` and `ORBIT.8xp`. Run **RUNORBIT**, then press **ENTER** at the pause. Press a key after the drawing finishes. The last line confirms that control returned to TI-BASIC.
+
+```text
+Disp "BEFORE ASM"
+Pause
+prgmORBIT
+Disp "BACK IN BASIC"
+```
+
+### Compile a program on the calculator
+
+<p align="center">
+  <img width="60%" src="media/compiler.gif" alt="Editing PXHEX, compiling it with PXCMP and running the generated PXSHOW program">
+</p>
+
+1. Transfer `PXHEX.8xp` and `PXCMP.8xp`. Make sure the name **PXSHOW** is free.
+2. Open **PRGM → EDIT → PXHEX** to see the `Asm84CEPrgm` header and hex digits. Exit with **2nd → MODE**.
+3. Run **PXCMP**. Its single line, `AsmComp(prgmPXHEX,prgmPXSHOW)`, creates **PXSHOW** on the calculator.
+4. Run **PXSHOW** from **PRGM**. It prints **ASM** and waits for a key.
+
+To clean up, remove only the example programs you transferred and the **PXSHOW** you created under **2nd → + (MEM) → 2:Mem Management/Delete → 7:Prgm**. The examples are independent of your Paradox settings.
+
+[Example sources](../examples/programs.asm) · [Build the examples](DEVELOPMENT.md#build-the-examples)
+
 ## From the home screen
 
 <p align="center">
