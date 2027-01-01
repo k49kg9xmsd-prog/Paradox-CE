@@ -1,78 +1,80 @@
 <p align="center">
-  <img src="docs/media/paradox.svg" width="100%" alt="Paradox 1.0 for TI-84 Plus CE Python — What if ASM had never been removed?">
+  <img src="docs/media/paradox.svg" width="100%" alt="Paradox 1.1 Beta 1 for TI-84 Plus CE Python">
 </p>
+
+# Paradox 1.1 Beta 1
+
+**What if ASM had never been removed?** Paradox brings the classic ASM commands back to the TI-84 Plus CE Python. Run a program from PRGM, call ASM from TI-BASIC, or write and compile hexadecimal code on the calculator.
+
+**Beta 1** includes two editions with the same ASM engine. Install only one. Back up your data before installing or switching editions. The installer requires an existing way to run ASM on your calculator.
+
+[Installation](#installation) · [Upgrading](#upgrading-or-switching-editions) · [Examples](docs/GUIDE.md#asm-examples) · [Building](docs/DEVELOPMENT.md) · [Tests](tests/results/beta1/README.md) · [繁體中文](docs/README.zh-TW.md)
+
+## Choose one edition
+
+**Paradox** is a 5,451-byte installer. Open the app once to enable ASM and again to disable it. A brief message confirms the change. There are no settings, animations or saved preferences.
+
+**Paradox-UI** is a 60,398-byte installer. It includes the introduction, animations, settings and About screen. Open the app again for Settings. Only tutorial completion is saved.
+
+Both support direct PRGM launch, TI-BASIC calls, hexadecimal ASM, AsmComp, CATALOG and HELP. Both installers are named `PARADOX.8xp` and both apps appear as **Paradox** in APPS. Keep the edition ZIPs in separate folders.
 
 <p align="center">
-  <strong><a href="https://github.com/k49kg9xmsd-prog/Paradox-CE/releases">Releases</a></strong> &nbsp; · &nbsp;
-  <a href="#installation">Installation</a> &nbsp; · &nbsp;
-  <a href="#saved-settings-and-removal">Saved settings &amp; removal</a> &nbsp; · &nbsp;
-  <a href="docs/DEVELOPMENT.md">Build from source</a>
+  <img src="docs/media/enabled-b1.png" width="31%" alt="Paradox activation message">
+  <img src="docs/media/restored-b1.png" width="31%" alt="Paradox-UI after activation">
+  <img src="docs/media/panel-b1.png" width="31%" alt="Live settings">
 </p>
-
-Remember picking a game from **PRGM** and pressing **ENTER**? Paradox brings that shortcut back to the TI-84 Plus CE Python.
-
-## Run ASM from PRGM
-
-<p align="center">
-  <img src="docs/media/orbit.gif" width="48%" alt="Selecting ORBIT in PRGM and running it to draw a blue and pink curve">
-  <img src="docs/media/commands.gif" width="48%" alt="Browsing the three ASM commands and opening CATALOG HELP">
-  <br>
-  <sub>Direct launch &nbsp; · &nbsp; ASM commands in CATALOG &nbsp; · &nbsp; Recorded in CEmu</sub>
-</p>
-
-Open **PRGM**, highlight **ORBIT** and press **ENTER** to put `prgmORBIT` on the home screen. Press **ENTER** again to watch an eZ80 program draw a curve from 8,000 points. Press a key to return. **Run ASM directly** is on by default.
-
-- **Use the classic commands.** Open **CATALOG** with **2nd → 0** to find `Asm(`, `AsmComp(` and `Asm84CEPrgm`.
-- **Call ASM from TI-BASIC.** Watch `RUNORBIT` hand control to the graphics routine and resume on the very next line.
-- **Compile on the calculator.** Turn editable hex into a runnable program with `AsmComp(`.
-
-[See all three demos](docs/GUIDE.md#asm-examples) · [Read the ORBIT source](examples/orbit.asm) · [Build the examples](docs/DEVELOPMENT.md#build-the-examples)
-
-## First launch and settings
-
-<p align="center">
-  <img src="docs/media/intro.gif" width="48%" alt="Four-page first launch ending with ASM Restored">
-  <img src="docs/media/settings.gif" width="48%" alt="Turning on lowercase input, adjusting brightness and opening About">
-  <br>
-  <sub>First launch &nbsp; · &nbsp; Settings and About &nbsp; · &nbsp; Recorded in CEmu at 320 × 240</sub>
-</p>
-
-- **Type lowercase letters.** Enable lowercase input, then try **ALPHA → ALPHA → MATH** on the home screen to type `a`.
-- **Adjust the display.** Turn on inverted colors or use **← / →** to adjust brightness from 0 to 255. Hold a key for larger changes.
-- **Choose when to power down.** Automatic power off starts enabled. If you switch it off, remember to turn off the calculator yourself.
 
 ## Installation
 
-**Before you start** — Back up your calculator. The installer needs an existing CE environment that can run ASM programs. Only run programs you trust. Some older programs can crash or cause data loss.
+1. If an earlier copy is installed, follow [Upgrading](#upgrading-or-switching-editions) first. Keep a backup of your files and your previous installer.
+2. Extract either `Paradox-1.1-Beta1.zip` or `Paradox-UI-1.1-Beta1.zip`. Transfer the single `PARADOX.8xp` at the top of that folder. The four programs in `examples/` are optional. From source, [build](docs/DEVELOPMENT.md) and use `build/Paradox/` or `build/Paradox-UI/`.
+3. Run **PARADOX** using your existing ASM environment. After a successful install, press **ENTER**, then **CLEAR** to keep the installer.
+4. Open **APPS → Paradox**. In Paradox-UI, follow the guide if prompted and choose **Enjoy!** after the countdown. Look for **1.1b1**.
+5. Open **2nd → 0 (CATALOG)** and check for `Asm(`, `AsmComp(` and `Asm84CEPrgm`. On standard Paradox, opening the app again turns it off.
 
-1. Open [**Releases**](https://github.com/k49kg9xmsd-prog/Paradox-CE/releases) and download `PARADOX.8xp` under **Assets**. Transfer the file directly to your calculator using TI Connect CE. If another copy of the app is installed, follow the [replacement instructions](#saved-settings-and-removal) first.
-2. Run **PARADOX** in your ASM environment. After installation, press **ENTER**, then **CLEAR** to keep the installer.
-3. Open **APPS → Paradox**. Press **ENTER** to continue or **←** to go back. On the warning page, wait three seconds and press **ENTER** to acknowledge it.
-4. Choose **Enjoy!** The screen goes black for about a second, then shows **ASM Restored**. You can start typing right away.
+## Upgrading or switching editions
 
-Open **APPS → Paradox** again to change settings. Use **↑ / ↓** to move, **ENTER** to select and **CLEAR** to save and exit. See the [illustrated guide](docs/GUIDE.md) for more examples.
+Follow these steps for a working installation. After a failed install, follow [Troubleshooting](#troubleshooting) first. All versions use the same app name. Back up both settings AppVars if present. Keep them archived.
 
-## Saved settings and removal
+1. Disable the installed edition. For standard Paradox, check CATALOG first. If the commands are present, open Paradox once to disable it. For Paradox-UI or earlier versions, choose **Disable Paradox** and confirm. Resolve any warnings before continuing. If the app state is unclear, stop before deleting anything.
+2. Open **2nd → + (MEM) → 2:Mem Management/Delete → A:Apps** and remove only **Paradox**. Under **7:Prgm**, remove the old **PARADOX** installer if present. Keep **YUZUCFGA** and **YUZUCFGB**.
+3. Follow installation steps 2–5. Check your preferences before making changes. If you need to roll back, disable and remove Beta 1 the same way and reinstall the previous version from your backup.
 
-Paradox saves your switches, brightness and first-launch progress in two archived AppVars named **`YUZUCFGA`** and **`YUZUCFGB`**. It alternates between them, so you may see only one. After a RAM clear, open **APPS → Paradox** once to reapply your preferences.
+In Paradox-UI, an archived completion record from either previous slot skips the guide. Old settings are never imported, replaced or deleted. Disable Paradox before removing or moving apps. On the tested OS, deleting the active app from MEM cleared its two hooks but left live changes to lowercase and auto power off in place.
 
-<p align="center">
-  <img src="docs/media/memory.png" width="45%" alt="Memory Management menu with B:AppVars selected">
-  <img src="docs/media/appvars.png" width="45%" alt="Archived YUZUCFGA and YUZUCFGB at the bottom of the AppVars list">
-</p>
+## Troubleshooting
 
-- **Pause** — In settings, choose **Disable Paradox** and confirm with **ENTER**. Opening Paradox again reactivates it.
-- **Replace the app** — Disable it first. In **2nd → + (MEM) → 2:Mem Management/Delete**, choose **A:Apps** and delete only **Paradox**. Keep both AppVars, then run the installer again.
-- **Remove everything** — Disable and remove the app as above. In **B:AppVars**, highlight **YUZUCFGA** and **YUZUCFGB** one at a time, press **DEL** and confirm **Yes** for each one present. Under **7:Prgm**, delete **PARADOX** if you kept the installer. Leave unrelated files alone.
+- **No clear app space** means the installer declined the write. On a clean guest, check Archive space and fragmentation. If an earlier installation failed, restore your backup. A different or incomplete image can also cause this warning.
+- **App verification failed** means the installer stopped before writing the length. It leaves the affected area alone. Restore your clean emulator snapshot.
+- **App length check failed** means the unwritten positions still appear blank. In a disposable emulator session, retry with the exact same installer. If this repeats, restore a clean snapshot.
+- **App length invalid** or **Invalid app list** means you should stop and restore a backup. Do not run or delete an entry after a failed write, even if it appears in APPS.
+- **Paradox already listed** reports only what TI-OS found. For a working copy, follow the upgrade steps above. After a write error or suspected power loss, restore your backup.
+- **LCD busy** (Paradox-UI) after disabling means Paradox is inactive, but inversion may still be on. Once the LCD is available, reopen Paradox, enter Settings and press **←** on Invert colors. Disable again if needed.
+- **Hook in use** identifies the first occupied slot. Paradox releases its own callbacks and stays inactive. Close or disable the competing feature before reopening Paradox.
 
-Deleting both AppVars removes all saved preferences and brings back the introduction on the next activation. Deleting just one can bring back older settings. [More about backups and resets](docs/GUIDE.md#where-your-settings-live).
+## Using ASM
 
-## Compatibility
+- Select **ORBIT** in PRGM and press **ENTER** twice to run it with direct launch enabled. Press a key to return.
+- Open **2nd → 0 (CATALOG)** for `Asm(`, `AsmComp(` and `Asm84CEPrgm`. Press **+** on a command for HELP.
+- Try **RUNORBIT** to see a BASIC caller resume, or use **PXHEX** with **PXCMP** to compile on the calculator. See [the example guide](docs/GUIDE.md).
+- The program-specific OnBlock handling was removed in Alpha 3. In the tested loops, OnBlock blocked ON during arithmetic but not while polling `getKey`. Code relying on the earlier special wait can behave differently.
 
-Tested in the CEmu core with English TI-OS **5.8.1.0012** on an emulated **Rev M TI-84 Plus CE Python**. Physical hardware and other OS versions remain unverified. Display effects and timing can vary.
+## Guide record and removal
 
-[Build and test notes](docs/DEVELOPMENT.md) · [SHA-256](SHA256SUMS) · [Source](src/main.asm)
+Standard Paradox never reads, creates or deletes either guide record. The following guide and settings behavior applies only to Paradox-UI.
 
----
+Paradox-UI uses **YUZUCFGB** or **YUZUCFGA** for a one-time guide marker. It prefers an empty B slot, then an empty A. Existing files stay untouched. The eight-byte marker uses the original v1 format and fixed compatibility values. It contains no brightness field. No current switch choice is copied to it.
 
-Created by [Tim_Lin](https://www.cemetech.net/users/Tim_Lin). Based on [AsmHook2](https://github.com/RoccoLoxPrograms/AsmHook2) by RoccoLox Programs and Jacobly. [Credits and notices](THIRD_PARTY.md).
+- **Guide not saved** means completion could not be recorded. Check Archive space and both names. You may continue using Paradox. If you saw this message, the guide can return on the next activation.
+- **Disable Paradox** releases the app's callbacks, resets lowercase and auto power off, and requests normal colors. Brightness stays at the current level.
+- **Uninstall** by following upgrade steps 1–2. You may leave the marker in Archive. Back up your data before removing any files and check ownership, as earlier Yuzu versions also used those names.
+
+## Compatibility and feedback
+
+All 54 suites passed. The [regression suite](tests/results/beta1/README.md) uses the CEmu core with English TI-OS 5.8.1.0012 on an emulated TI-84 Plus CE Python Rev M. The author tested Alpha 12 on Rev AC. Beta 1 has not been tested on that physical unit. Other OS versions, languages, the TI-83 Premium CE and third-party hook combinations remain unverified.
+
+Please report the edition, calculator model, hardware revision, OS version, language and steps to reproduce the problem in [Issues](https://github.com/k49kg9xmsd-prog/Paradox-CE/issues). Include other active utilities. Please omit ROMs and emulator states.
+
+[Changes since 1.0](CHANGELOG.md) · [Credits and notices](THIRD_PARTY.md)
+
+Created by [Tim_Lin](https://www.cemetech.net/users/Tim_Lin). Based on [AsmHook2](https://github.com/RoccoLoxPrograms/AsmHook2) by RoccoLox Programs and Jacobly.

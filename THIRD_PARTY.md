@@ -1,6 +1,6 @@
 # Credits and notices
 
-Paradox 1.0 was developed by [Tim_Lin](https://www.cemetech.net/users/Tim_Lin) for the TI-84 Plus CE Python.
+Paradox was developed by [Tim_Lin](https://www.cemetech.net/users/Tim_Lin) for the TI-84 Plus CE Python.
 
 ## Calculator software
 
@@ -15,3 +15,9 @@ Paradox uses rasterized [Space Grotesk](licenses/Space-Grotesk.txt), [Lato](lice
 Screens and recordings were captured from the [CEmu](https://github.com/CE-Programming/CEmu) core. The [emulator test harness](tests/emu/basic_calls.c) carries its own [GPL-3.0-or-later notice](licenses/GPL-3.0.txt). That notice applies to the harness. The emulator, OS, ROM and saved states are excluded.
 
 These notices apply to their respective components. This repository does not grant a blanket license for third-party code. Paradox is an independent project unaffiliated with Texas Instruments.
+
+## Upstream terms
+
+The [AsmHook2 v2.2 tree](https://github.com/RoccoLoxPrograms/AsmHook2/tree/d58ddc4cd5899985863461cc65f49d3686f14614) contains separate terms for app.inc. We found no project-wide redistribution grant in the tagged tree. Confirm the remaining terms with the authors before public distribution. This build adds no new project license.
+
+[OnBlock](https://www.cemetech.net/downloads/files/1364/x1364) by Matt Waltz, based on Justin Wales's original program, was an external test input. Its binary and source are not included.
