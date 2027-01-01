@@ -1,5 +1,0 @@
-sb1_0 apd=0A raw=95 lcd=2D 0 (False, False) []
-sb1_1 apd=0C raw=95 lcd=2D 1 (False, False) []
-sb1_2 apd=0C raw=95 lcd=27 0 (False, False) []
-sb1_3 apd=0C raw=95 lcd=2D 1 (True, True) [('YUZUCFGB', True, '0800595a434601011cb8')]
-panelb1 apd=0C raw=95 lcd=27 0 (True, True) [('YUZUCFGB', True, '0800595a434601011cb8')]

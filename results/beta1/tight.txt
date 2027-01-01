@@ -1,1 +1,0 @@
-PASS installer refused with 32348 bytes free. All Flash bytes unchanged.

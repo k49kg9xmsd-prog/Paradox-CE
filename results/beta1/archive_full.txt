@@ -1,5 +1,0 @@
-before home=1
-blocked home=0
-home home=1
-edited home=1
-PASS archive_full zero-byte fixture and all guide marker checks

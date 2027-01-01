@@ -1,7 +1,0 @@
-sbase_0 apd=0A raw=95 lcd=2D 0 (False, False) []
-sbase_1 apd=0C raw=95 lcd=2D 1 (False, False) []
-sbase_2 apd=0C raw=95 lcd=2D 1 (True, True) []
-toggle0 apd=0C raw=95 lcd=2D 1 (False, False) []
-toggle1 apd=0C raw=95 lcd=2D 1 (True, True) []
-toggle2 apd=0C raw=95 lcd=2D 1 (False, False) []
-toggle3 apd=0C raw=95 lcd=2D 1 (True, True) []

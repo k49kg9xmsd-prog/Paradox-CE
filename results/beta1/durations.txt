@@ -1,8 +1,0 @@
-standard enabled False ENTER hold ms 30 first/last complete sample, 5ms intervals 65 825
-standard enabled True ENTER hold ms 30 first/last complete sample, 5ms intervals 65 835
-standard enabled False ENTER hold ms 100 first/last complete sample, 5ms intervals 65 825
-standard enabled True ENTER hold ms 100 first/last complete sample, 5ms intervals 70 835
-standard enabled False ENTER hold ms 180 first/last complete sample, 5ms intervals 65 825
-standard enabled True ENTER hold ms 180 first/last complete sample, 5ms intervals 70 835
-standard enabled False ENTER hold ms 400 first/last complete sample, 5ms intervals 65 825
-standard enabled True ENTER hold ms 400 first/last complete sample, 5ms intervals 70 835

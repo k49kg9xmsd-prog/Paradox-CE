@@ -1,8 +1,0 @@
-before home=1
-pending home=0 YUZUCFGB:R:0800595a434601011cb8
-cancel home=0
-home home=1
-retry home=0 YUZUCFGB:R:0800595a434601011cb8
-saved home=1 YUZUCFGB:A:0800595a434601011cb8
-edited home=1 YUZUCFGB:A:0800595a434601011cb8
-PASS gc zero-byte fixture and all guide marker checks

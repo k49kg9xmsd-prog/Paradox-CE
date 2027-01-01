@@ -1,4 +1,0 @@
-PASS direct removal, hooks cleared at 181050 us, first image change at 181300 us, erased, records preserved, lowercase/APD (False, True)
-PASS both standard notices, ENTER held 30 ms
-PASS both standard notices, ENTER held 180 ms
-PASS automatic exit and PRGM during notice

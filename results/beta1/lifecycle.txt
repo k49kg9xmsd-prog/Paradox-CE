@@ -1,7 +1,0 @@
-PASS direct removal, hooks cleared at 180940 us, first image change at 181200 us, erased, records preserved, lowercase/APD (False, True)
-PASS direct removal, hooks cleared at 182040 us, first image change at 182280 us, erased, records preserved, lowercase/APD (True, False)
-PASS row 35 center 160.0
-PASS row 55 center 159.5
-PASS row 175 center 160.0
-First complete message at 1875 ms, longest black interval 0 ms (5 ms samples)
-PASS UI return, guide marker preserved and PRGM during notice
