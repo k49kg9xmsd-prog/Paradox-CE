@@ -1,0 +1,28 @@
+flat assembler  version g.lexx
+3 passes, 161 bytes.
+flat assembler  version g.lexx
+3 passes, 84 bytes.
+RR YDIRECT #1 PASS probe,43,hook,9 files
+RR YEXPL #1 PASS probe,43,hook,9 files
+RR YOPEN #1 PASS probe,43,hook,9 files
+RR YCOLON #1 PASS probe,43,hook,9 files
+RR YNEST #1 PASS probe,43,hook,9 files
+RR YLOOP #1 PASS probe,43,hook,9 files
+AR YDIRECT #1 PASS probe,43,hook,9 files
+AR YEXPL #1 PASS probe,43,hook,9 files
+AR YOPEN #1 PASS probe,43,hook,9 files
+AR YCOLON #1 PASS probe,43,hook,9 files
+AR YNEST #1 PASS probe,43,hook,9 files
+AR YLOOP #1 PASS probe,43,hook,9 files
+RA YDIRECT #1 PASS probe,43,hook,9 files
+RA YEXPL #1 PASS probe,43,hook,9 files
+RA YOPEN #1 PASS probe,43,hook,9 files
+RA YCOLON #1 PASS probe,43,hook,9 files
+RA YNEST #1 PASS probe,43,hook,9 files
+RA YLOOP #1 PASS probe,43,hook,9 files
+AA YDIRECT #1 PASS probe,43,hook,9 files
+AA YEXPL #1 PASS probe,43,hook,9 files
+AA YOPEN #1 PASS probe,43,hook,9 files
+AA YCOLON #1 PASS probe,43,hook,9 files
+AA YNEST #1 PASS probe,43,hook,9 files
+AA YLOOP #1 PASS probe,43,hook,9 files

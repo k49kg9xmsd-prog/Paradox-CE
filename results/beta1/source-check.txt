@@ -1,0 +1,4 @@
+Alpha 12 archive SHA-256 0ea4203cf595c72a48085655c5d1dcdbf63f5860f40286e4b9f0f13c500ceac9
+Compared 57 files in src, include, licenses and examples.
+Only differences: src/ui/sprites.asm, src/version.inc
+PASS runtime assembly unchanged, including installer, settings and both entry points

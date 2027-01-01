@@ -1,0 +1,8 @@
+  0s timer=73 LCD=927 off=0 brightness=105
+ 30s timer=61 LCD=927 off=0 brightness=105
+ 60s timer=49 LCD=927 off=0 brightness=105
+ 90s timer=36 LCD=927 off=0 brightness=96
+120s timer=24 LCD=927 off=0 brightness=6
+150s timer=12 LCD=927 off=0 brightness=6
+180s timer=96 LCD=12c off=1 brightness=0
+PASS automatic power off, wake, home, panel preserved the live backlight

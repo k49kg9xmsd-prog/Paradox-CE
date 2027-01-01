@@ -1,0 +1,21 @@
+PASS Archive yes programs and App verified
+PASS Archive no programs and App verified
+PASS Archive clear programs and App verified
+PASS RAM yes programs and App verified
+PASS RAM no programs and App verified
+PASS RAM clear programs and App verified
+PASS retained bit 0 2 2fe6ff stop warning, exact Flash
+PASS retained bit 0 4 3be6ff stop warning, exact Flash
+PASS retained bit 0 6 6be6ff stop warning, exact Flash
+PASS retained bit 0 7 abe6ff stop warning, exact Flash
+PASS retained bit 1 0 ffe7ff stop warning, exact Flash
+PASS retained bit 1 3 ffeeff stop warning, exact Flash
+PASS retained bit 1 4 fff6ff stop warning, exact Flash
+PASS retained bit 2 0 2be601 stop warning, exact Flash
+PASS retained bit 2 1 2be602 stop warning, exact Flash
+PASS retained bit 2 2 2be604 stop warning, exact Flash
+PASS retained bit 2 3 2be608 stop warning, exact Flash
+PASS retained bit 2 4 2be610 stop warning, exact Flash
+PASS retained bit 2 5 2be620 stop warning, exact Flash
+PASS retained bit 2 6 2be640 stop warning, exact Flash
+PASS retained bit 2 7 2be680 stop warning, exact Flash

@@ -1,0 +1,42 @@
+help index=1 first=d9acfa7b clear=d9acfa7b drawn=10f4e1e3 outside=0
+help index=2 first=a8e4ee11 clear=a8e4ee11 drawn=3084d45d outside=0
+help index=3 first=7ea7bee9 clear=7ea7bee9 drawn=24da6ae9 outside=0
+help index=4 first=96d9fb85 clear=96d9fb85 drawn=6790f8ed outside=0
+previous index=3 first=7ea7bee9 clear=7ea7bee9 drawn=24da6ae9 outside=0
+previous index=2 first=a8e4ee11 clear=a8e4ee11 drawn=3084d45d outside=0
+previous index=1 first=d9acfa7b clear=d9acfa7b drawn=10f4e1e3 outside=0
+previous index=0 first=835d1bb0 clear=835d1bb0 drawn=f8bfdb64 outside=0
+next index=1 first=d9acfa7b clear=d9acfa7b drawn=10f4e1e3 outside=0
+next index=2 first=a8e4ee11 clear=a8e4ee11 drawn=3084d45d outside=0
+next index=3 first=7ea7bee9 clear=7ea7bee9 drawn=24da6ae9 outside=0
+next index=4 first=96d9fb85 clear=96d9fb85 drawn=6790f8ed outside=0
+highlight 462fb72b
+help d9acfa7b
+paste 249c12d3
+highlight 30a21617
+help a8e4ee11
+paste 9b4b7c04
+highlight 130a65cb
+help 7ea7bee9
+paste b83489ac
+highlight 5ed5faea
+help 96d9fb85
+previous 7ea7bee9
+previous a8e4ee11
+previous d9acfa7b
+previous 835d1bb0
+next d9acfa7b
+next a8e4ee11
+next 7ea7bee9
+next 96d9fb85
+cancel 5ed5faea
+catalog-first f97a398f
+catalog-last 73538269
+catalog-wrap f97a398f
+Catalog and help match on all 23 screens
+RR PASS 38 compiled bytes, source and caller intact
+RA PASS 38 compiled bytes, source and caller intact
+AR PASS 38 compiled bytes, source and caller intact
+AA PASS 38 compiled bytes, source and caller intact
+RR PASS 256 compiled bytes, source and caller intact
+AA PASS 256 compiled bytes, source and caller intact

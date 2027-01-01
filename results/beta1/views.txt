@@ -1,0 +1,4 @@
+aboutb1 apd=0C raw=95 lcd=27 0 (True, True) [('YUZUCFGB', True, '0800595a434601011cb8')]
+againb1 apd=0C raw=95 lcd=27 0 (True, True) [('YUZUCFGB', True, '0800595a434601011cb8')]
+returnedb1 apd=0C raw=95 lcd=2D 1 (True, True) [('YUZUCFGB', True, '0800595a434601011cb8')]
+editedb1 apd=00 raw=95 lcd=27 0 (True, True) [('YUZUCFGB', True, '0800595a434601011cb8')]

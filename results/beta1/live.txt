@@ -1,0 +1,16 @@
+PASS ram-set OS, displayed switch and OS after CLEAR = 1
+PASS ram-res OS, displayed switch and OS after CLEAR = 0
+PASS archive-set OS, displayed switch and OS after CLEAR = 1
+PASS archive-res OS, displayed switch and OS after CLEAR = 0
+PASS live OS brightness, switches, reopen, reset cancel/confirm, unchanged marker
+PASS panel APD 1 disable, countdown, reactivation, brightness 126
+PASS shortcut APD 1 disable, countdown, reactivation, brightness 126
+PASS forced APD 1 disable, countdown, reactivation, brightness 126
+PASS panel APD 0 disable, countdown, reactivation, brightness 126
+PASS shortcut APD 0 disable, countdown, reactivation, brightness 126
+PASS forced APD 0 disable, countdown, reactivation, brightness 126
+PASS about unchanged records, LCD enabled 0
+PASS dialog unchanged records, LCD enabled 0
+PASS apd-off unchanged records, LCD enabled 1
+PASS second-on unchanged records, LCD enabled 0
+PASS guide unchanged records, LCD enabled 0

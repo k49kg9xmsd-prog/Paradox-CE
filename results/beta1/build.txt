@@ -1,0 +1,81 @@
+python3 -B tools/distribution.py --clean-legacy
+rm -f build/Paradox/PARADOX.8xp build/Paradox-UI/PARADOX.8xp build/YZPROBE.8xp examples/ORBIT.8xp examples/RUNORBIT.8xp examples/PXHEX.8xp examples/PXCMP.8xp examples/orbit.bin
+python3 -B tools/intro.py
+assetRowColors 649
+assetSplashLighten 662
+assetWordmark 801
+assetTagline 1229
+assetGlyphs 3389
+Atlas 4158
+Frames 12866 66
+assetSplashFrames 12866
+Big 7368
+assetLogoBig 7368
+Mini 3502
+assetLogoMini 3502
+assetExitScale 800
+assetSlideScales 504
+assetWarningFrames 1495
+assetDisableFrames 6776
+assetDisableFades 1303
+art total 47092
+mkdir -p build/Paradox
+mkdir -p build/Paradox-UI
+fasmg  src/main.asm build/Paradox/PARADOX.8xp
+flat assembler  version g.lexx
+fasmg -i 'PARADOX_UI := 1' src/main.asm build/Paradox-UI/PARADOX.8xp
+flat assembler  version g.lexx
+5 passes, 1.1 seconds, 5451 bytes.
+5 passes, 3.2 seconds, 60398 bytes.
+python3 -B tools/test_compat.py
+.........
+----------------------------------------------------------------------
+Ran 9 tests in 0.468s
+
+OK
+python3 -B tools/check_image.py build/Paradox/PARADOX.8xp
+PASS embedded app 3976 bytes, 92 ordered, disjoint relocation records
+python3 -B tools/check_image.py build/Paradox-UI/PARADOX.8xp
+PASS embedded app 58923 bytes, 454 ordered, disjoint relocation records
+Host checks only. Supply YUZUCE and STATE to run the active-home suites.
+sha256sum -c SHA256SUMS
+build/Paradox-UI/PARADOX.8xp: OK
+build/Paradox/PARADOX.8xp: OK
+python3 -B tools/inspect8xp.py build/Paradox/PARADOX.8xp
+build/Paradox/PARADOX.8xp PARADOX CE compiled ASM marker matches the entry format. Execution unverified. 
+python3 -B tools/inspect8xp.py build/Paradox-UI/PARADOX.8xp
+build/Paradox-UI/PARADOX.8xp PARADOX CE compiled ASM marker matches the entry format. Execution unverified. 
+Paradox matches the preview checksum.
+python3 -B tools/test_compat.py
+.........
+----------------------------------------------------------------------
+Ran 9 tests in 0.625s
+
+OK
+python3 -B tools/check_image.py build/Paradox/PARADOX.8xp
+PASS embedded app 3976 bytes, 92 ordered, disjoint relocation records
+python3 -B tools/check_image.py build/Paradox-UI/PARADOX.8xp
+PASS embedded app 58923 bytes, 454 ordered, disjoint relocation records
+FASMG="fasmg" bash examples/build.sh
+flat assembler  version g.lexx
+3 passes, 0.4 seconds, 40176 bytes.
+flat assembler  version g.lexx
+3 passes, 115 bytes.
+flat assembler  version g.lexx
+3 passes, 0.1 seconds, 93 bytes.
+flat assembler  version g.lexx
+3 passes, 0.1 seconds, 159 bytes.
+sha256sum -c SHA256SUMS
+build/Paradox-UI/PARADOX.8xp: OK
+build/Paradox/PARADOX.8xp: OK
+python3 -B tools/distribution.py
+PASS two installers and four verified examples
+examples/ORBIT.8xp: OK
+examples/PXCMP.8xp: OK
+examples/PXHEX.8xp: OK
+examples/RUNORBIT.8xp: OK
+PASS both installers, artwork and four examples reproduced
+Kept modified file ORBIT.8xp
+PASS legacy installer and modified example preserved, extra programs rejected
+PASS duplicate standard installer rejected
+PASS missing fixtures rejected

@@ -1,0 +1,4 @@
+PASS direct R SYNTAX line 3 cursor (38, 99, 47, 112) files and placement intact
+PASS explicit R SYNTAX line 3 cursor (38, 99, 47, 112) files and placement intact
+PASS direct A SYNTAX line 3 cursor (38, 99, 47, 112) files and placement intact
+PASS explicit A SYNTAX line 3 cursor (38, 99, 47, 112) files and placement intact
