@@ -1,0 +1,1 @@
+PARADOX_VERSION := "1.1b1"
